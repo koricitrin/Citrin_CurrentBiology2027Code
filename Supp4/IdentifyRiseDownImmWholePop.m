@@ -67,7 +67,7 @@ function RiseDownTable = IdentifyRiseDownImmWholePop(path, delay, savepath, thre
     % load(behPar_path, 'behPar');
     % 
 
-    p = 95; % overwrite GlobalConstFq to just use p value of 95
+    p = 90; %
     numShuffle = 1000;
     rec_name = [];
     neu_id = [];
