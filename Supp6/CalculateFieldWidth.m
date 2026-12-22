@@ -47,7 +47,7 @@ function CalculateFieldWidth(NeuronType, trtype)
         
         % Threshold = baseline + 0.5 * std
         rateSegment = filteredRate(odorOnsetBin:delayOffsetBin);
-        thresholdVal = baseline + 2 * std(rateSegment);
+        thresholdVal = baseline + 0.5 * std(rateSegment);
         
         % Find left and right boundaries around peak
         left = maxBin;
