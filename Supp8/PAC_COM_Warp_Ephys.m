@@ -11,7 +11,7 @@ function PAC_COM_Warp_Ephys(savepath, FRPath)
      
         cd(savepath)
           
-           foldername = ['PAC_COM_Warp_0-Warp_normTogether'];   
+           foldername = ['TIC_COM_Warp_0-Warp_normTogether'];   
             mkdir(foldername)  
         
         cd(FRPath)

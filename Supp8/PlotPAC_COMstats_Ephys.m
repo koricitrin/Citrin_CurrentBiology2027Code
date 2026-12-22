@@ -7,10 +7,10 @@ COM_3545_Cat = [];
 COM_4555_Cat = [];
 COM_56_Cat= [];
 
-    for k = 1:size(Paths,1)
+    for k = 1:size(Paths)
         path = Paths(k,:);
-        cd([path '\PAC_COM_EarlyLate_0403\'])
-        load('COM_NormTogether_07.mat')
+        cd([path '\PAC_COM_EarlyLate\'])
+        load('COM_Norm_0.mat')
         % COM_45_Cat = [com_45; COM_45_Cat];
         COM_67_Cat = [COM_67_Cat; com_67];
         % COM_3545_Cat = [com_3545; COM_3545_Cat];
@@ -51,16 +51,16 @@ data67 = [mean(COM_67_Cat_Sec), sem_data_67]
 
     histogram(COM_4555_Cat_Sec, 'BinWidth', 0.1,  'FaceColor', 'k', 'Normalization', 'probability')
     histogram(COM_67_Cat_Sec, 'BinWidth', 0.1, 'FaceColor',  [0 0.4470 0.7410], 'Normalization', 'probability')
-    ylim([0 0.45])
+    ylim([0 0.28])
     xlim([0 7])
     xticks([0:7])
     % xticks([0:500:3500])
     set(gca, 'FontSize', 20)
     % xticklabels({0:1:7})
-    xlabel('Time from last lick (s)')
+    xlabel('Time (s)')
     ylabel('Probability')
     legend({'Early lick' 'Late lick'}, 'location', 'northwest')
-    T = ['PAC-COM-normTogether-07']
+    T = ['TIC-COM']
     title(T)
     print('-painters','-dpdf',[T],'-r600');
     print('-painters','-dpng',[T],'-r600');
@@ -70,25 +70,25 @@ data67 = [mean(COM_67_Cat_Sec), sem_data_67]
       figure('Units', 'pixels', 'Position', [100, 100, 400, 400])
      subplot(2,1,1)
     hold on
-    histogram(COM_4555_Cat_Sec, 'BinWidth', 0.14,  'FaceColor', 'k', 'Normalization', 'probability')
-    histogram(COM_67_Cat_Sec, 'BinWidth', 0.14, 'FaceColor',  [0 0.4470 0.7410], 'Normalization', 'probability')
-    ylim([0 0.4])
+    histogram(COM_4555_Cat_Sec, 'BinWidth', 0.1,  'FaceColor', 'k', 'Normalization', 'probability')
+    histogram(COM_67_Cat_Sec, 'BinWidth', 0.1, 'FaceColor',  [0 0.4470 0.7410], 'Normalization', 'probability')
+    ylim([0 0.28])
     xlim([0 7])
     xticks([0:7])
     % xticks([0:500:3500])
     set(gca, 'FontSize', 14)
     % xticklabels({0:1:7})
-    xlabel('Time from last lick (s)')
+    xlabel('Time (s)')
     ylabel('Probability')
     % legend({'Early lick' 'Late lick'}, 'location', 'northwest')
     title('Center of mass')
         subplot(2,1,2)
         hold on
-        load('Z:\Kori\immobile_code\Ephys\0403\COM_Norm_Warp.mat')
-    histogram(com_4555/2800, 'BinWidth', 0.02,  'FaceColor', 'k', 'Normalization', 'probability')
-    histogram(com_67/2800, 'BinWidth', 0.02, 'FaceColor',  [0 0.4470 0.7410], 'Normalization', 'probability')
+        load('Z:\Kori\immobile_code\Ephys\Oct2026\COM_Norm_Warp.mat')
+    histogram(com_4555/2800, 'BinWidth', 0.015,  'FaceColor', 'k', 'Normalization', 'probability')
+    histogram(com_67/2800, 'BinWidth', 0.015, 'FaceColor',  [0 0.4470 0.7410], 'Normalization', 'probability')
    
-      ylim([0 0.4])
+      ylim([0 0.28])
       ylabel('Probability')
     xlim([0 1])
     xticks([0 1])
