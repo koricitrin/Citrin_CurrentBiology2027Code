@@ -5,7 +5,7 @@ cd('Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\Shuff\
    load('All_Recs_RiseDownID_AlignLick.mat')
  
 TableLick = RiseDownTable;
-     load('All_Recs_RiseDownID_AlignLastLickthres.mat')
+     load('All_Recs_RiseDownID_AlignLastLick.mat')
 
 TableLastLick = RiseDownTable;
 
