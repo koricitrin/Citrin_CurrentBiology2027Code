@@ -11,9 +11,9 @@ elseif trialtype == 3
 end
 %%TIC vs field width
 
-load(['Z:\Kori\immobile_code\ReviewAnalysis\Width\FieldWidth' TrStr '05std.mat'])
+load(['Z:\Kori\immobile_code\ReviewAnalysis\Width\FieldWidth' TrStr '2std.mat'])
 TimeCellWidth = fieldSizeSec;
-load(['Z:\Kori\immobile_code\ReviewAnalysis\Width\TICWidth' TrStr '05std.mat'])
+load(['Z:\Kori\immobile_code\ReviewAnalysis\Width\TICWidth' TrStr '2std.mat'])
 TICWidthClu1 = fieldSizeSec(clusters.idx ==1);
 TICWidthClu2 = fieldSizeSec(clusters.idx ==2);
 [h,P] = kstest2(TimeCellWidth, TICWidthClu1)
