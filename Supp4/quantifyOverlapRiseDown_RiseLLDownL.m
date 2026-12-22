@@ -1,12 +1,12 @@
 % quantify overlap in rise down 
 
-cd('Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\')
+cd('Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\Shuff\')
 
-   load('All_Recs_RiseDownID_AlignLickthres.mat')
-     % load('A218-20260227-02_RiseDownID_LickWholePopthres.mat')
+   load('All_Recs_RiseDownID_AlignLick.mat')
+ 
 TableLick = RiseDownTable;
      load('All_Recs_RiseDownID_AlignLastLickthres.mat')
-     % load('A218-20260227-02_RiseDownID_LastLickWholePopthres.mat')
+
 TableLastLick = RiseDownTable;
 
 
