@@ -1,4 +1,4 @@
-function makeFRprofileTable_RiseLLDownL2(paths, save_path1, tablepath, rewomission, ch2, dff,thres,pac)
+function makeFRprofileTable_TICs(paths, save_path1, tablepath, rewomission, ch2, dff,thres,pac)
    % Recording_List_immKori;
      
 
