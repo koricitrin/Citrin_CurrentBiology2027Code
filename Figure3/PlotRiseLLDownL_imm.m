@@ -49,9 +49,7 @@ function PlotRiseLLDownL_imm(delay, cond)
         end  
     fr_profile_path = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\FR_Prof\PAC\FRprofileTable_align' CondStr 'dffgfthres.mat'];
     load(fr_profile_path, 'avgFR_profile', 'neu_id', 'rec_name', 'timeStepRun');
- 
-    cd('Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\PAC_plot\')    
- load('LastLickOrder.mat', 'sorted_All_ind')
+  
     FR_Array_sorted = [];
       % load('OrderLL.mat')
     for i = 1:length(sorted_All_ind)
