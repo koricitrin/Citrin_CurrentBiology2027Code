@@ -58,14 +58,7 @@ function RiseDownTable = IdentifyRiseDownImmWholePop(path, delay, savepath, thre
             % mFRStructNonStim.mFRArr =  mFRStructNonStim.mFRArr(:, 2:end); %need to remove 1st tr
 
       
-    info_path = ([path_i '_Info.mat']);
-    load(info_path, 'beh');
 
- 
-       
-    % behPar_path = ([path_i '_behPar_msess1.mat']);
-    % load(behPar_path, 'behPar');
-    % 
 
     p = 95; % overwrite GlobalConstFq to just use p value of 95
     numShuffle = 1000;
