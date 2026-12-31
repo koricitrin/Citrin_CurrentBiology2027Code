@@ -3,10 +3,10 @@
 cd('Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\')
 
    load('All_Recs_RiseDownID_AlignLickthres.mat')
-     % load('A218-20260227-02_RiseDownID_LickWholePopthres.mat')
+ 
 TableLick = RiseDownTable;
      load('All_Recs_RiseDownID_AlignLastLickthres.mat')
-     % load('A218-20260227-02_RiseDownID_LastLickWholePopthres.mat')
+ 
 TableLastLick = RiseDownTable;
 
 
