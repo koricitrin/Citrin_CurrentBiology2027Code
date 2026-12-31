@@ -23,7 +23,7 @@ mazeSess = 1;
    
       cd(path)
 
-    BasicInfo_smTr2P_immCopy(path,fileName); %%changed 5/24/24
+   %% BasicInfo_smTr2P_immCopy(path,fileName); %%changed 5/24/24
 %     %% align the spikes based on different run onset/reward/cue onset
      disp('Align trials based on reward onset')
      alignToReward2P_imm(path, fileName,mazeSess);
@@ -50,22 +50,11 @@ mazeSess = 1;
        %  % smooth spike trains
         disp('Convolve spike trains with Gaussian kernel (Rew,CueOn,LaskLick,FirstLick)')
         ConvSpikeTrain_Aligned2P_imm(path,fileName,mazeSess,i);
-       % 
-         disp(['Calculate peak firing rate with Gaussian kernel, only for spikes aligned to running onset'])
-         PeakFiringRate_Aligned2P_immEdit(path,fileName,i,mazeSess,0);
-       % 
-         disp('Calculate mean firing rate') 
-          MeanFiringRateAligned2P_immEdit(path,fileName,i,mazeSess,0);
-
-          disp('Calculate mean firing rate dffgf') 
-          MeanFiringRateAligned2P_immEdit_dFFGF(path,fileName,i,mazeSess,0);
+   
+    
         disp('Convolve spike trains with Gaussian kernel (Rew,CueOn,LaskLick,FirstLick), including the time before 0')
         ConvSpikeTrain_AlignedBef2P_imm(path,fileName,mazeSess,i);
-        % 
-         disp(['Calculate peak firing rate with Gaussian kernel, only for spikes aligned' ...
-             'to running onset, including the time before 0'])
-        PeakFiringRate_AlignedBef2P_imm(path,fileName,i,mazeSess,0);
-
+       
       end
 % %     
 
