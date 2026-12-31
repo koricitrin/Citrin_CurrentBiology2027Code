@@ -1,4 +1,4 @@
-function ProcessingAligned2P_immList2(pathList, delay, INT, ch2)
+function ProcessingAligned2P_immList2(pathList, delay, INT)
 %  cue  --- condition 2
 % rew --- condition 1
 % last lick --- condition 3
@@ -35,9 +35,7 @@ mazeSess = 1;
       fileName = [path(1,43:end-1) '_DataStructure_mazeSection1_TrialType1']
      end
    
-     if ch2 == 1
-        path = [path 'Ch2\'];
-     end
+   
       cd(path)
 
     BasicInfo_smTr2P_immCopy(path,fileName); %%changed 5/24/24
