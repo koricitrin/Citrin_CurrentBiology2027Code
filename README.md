@@ -16,4 +16,4 @@ Make averaged dFF array: makeFRprofileTable_TICs.m (for TICs), /makeFRprofileTab
 Make heatmap of TICs: PlotRiseLLDownL_imm.mat
 Make heatmap of whole population ordered by increasing and decreasing neurons: PlotRiseDown_immAllWhole.mat
 
-Email: koricitrin@gmail.com for questions on how to run the code. 
+Email: koricitrin@gmail.com for more questions on how to run the code. 
