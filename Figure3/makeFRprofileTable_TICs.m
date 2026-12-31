@@ -1,4 +1,4 @@
-function makeFRprofileTable_TICs(paths, save_path1, tablepath, rewomission, ch2, dff,thres,pac)
+function makeFRprofileTable_TICs(paths, save_path1, tablepath, rewomission, dff,thres,pac)
    % Recording_List_immKori;
      
 
@@ -45,12 +45,10 @@ avgFR_profile =[];
     for i = 1:size(paths,1)
 
 
-        if ch2 == 1
-            path = [paths(i,:) 'Ch2\'];
-        else
+        
            % path = [paths{i,:}];
              path = [paths(i,:)];
-        end
+      
         cd(path)
         sess = [path(1,43:58)];
         disp(sess)
