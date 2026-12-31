@@ -175,6 +175,6 @@ avgFR_profile =[];
         clear Ind_3to4 Ind_5to6 Ind_35to45 Ind_1to2
 end 
 
-    save(save_path, 'rec_name', 'neu_id' , 'avgFR_profile_NotNorm', 'avgFR_profile_3545_NotNorm', 'avgFR_profile_56_NotNorm', 'avgFR_profile_34_NotNorm', 'avgFR_profile_4555_NotNorm', 'avgFR_profile_3545', 'avgFR_profile_4555', 'avgFR_profile_34', 'avgFR_profile_56', 'avgFR_profile_Even', 'timeStepRun');
+    save(save_path, 'rec_name', 'neu_id' , 'avgFR_profile', 'avgFR_profile_NotNorm', 'avgFR_profile_3545_NotNorm', 'avgFR_profile_56_NotNorm', 'avgFR_profile_34_NotNorm', 'avgFR_profile_4555_NotNorm', 'avgFR_profile_3545', 'avgFR_profile_4555', 'avgFR_profile_34', 'avgFR_profile_56', 'avgFR_profile_Even', 'timeStepRun');
 end   
 
