@@ -1,57 +1,26 @@
-function PlotRiseLLDownL_imm(delay, cond)
+function PlotRiseLLDownL_imm(delay)
 
         
     BasePath = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\']
     cd(BasePath)
     save_path = [BasePath];
-    save_path2 = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\PAC_plot\'];
+    save_path2 = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\TIC_plot\'];
  
 
-        if cond == 1
-         CondStr = 'Cue';
-         namex = 'Time from cue onset (s)';
-        load('RiseCueDownLickNeurons_thres.mat')
-        [~,sorted_All_ind]  = sort(RiseCueDownLickRatio.RatioCue, 'descend'); 
-         NeuronSel =  RiseCueDownLickNeuronID;
-         name = ['RiseCueDownLickThres']
-         col = 'k'
-        elseif cond == 2
+        
          CondStr = 'LastLick';   
-         namex = 'Time from last lick (s)';
+         namex = 'Time (s)';
         load('RiseLastLickDownLickNeurons_thres.mat')
         [~,sorted_All_ind]  = sort(RiseLLDownLickRatio.RatioLastLick, 'descend'); 
         NeuronSel =  RiseLLDownLickNeuronID;
            name = ['RiseLLDownLickThres']
             col = 'm'
-        elseif cond == 3
-          CondStr = 'Rew';
-           namex = 'Time from reward (s)';
-           load('RiseRewDownLickNeurons_thres.mat') 
-          [~,sorted_All_ind]  = sort(RiseRewDownLickRatio.RatioRew, 'descend'); 
- 
-         NeuronSel =  RiseRewDownLickNeuronID;
-       
-          name = ['RiseRewDownLickThres']
-          col = 'b'
-          elseif cond == 4
-          CondStr = 'Lick';
-         namex = 'Time from first lick (s)';
-         %  load('RiseLickDownLLNeurons_thres.mat') 
-         %  [~,sorted_All_ind]  = sort(RiseLickDownLLRatio.RatioLick, 'descend'); 
-         %    col = 'm'
-         % NeuronSel =  RiseLickDownLLNeuronID;
-           % name = ['RiseLickLDownLastLickThres']
-           load('RiseLastLickDownLickNeurons_thres.mat')
-        [~,sorted_All_ind]  = sort(RiseLLDownLickRatio.RatioLastLick, 'descend'); 
-        NeuronSel =  RiseLLDownLickNeuronID;
-           name = ['RiseLLDownLickThres']
-            col = 'm'
-        end  
-    fr_profile_path = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\FR_Prof\PAC\FRprofileTable_align' CondStr 'dffgfthres.mat'];
+
+    fr_profile_path = ['Z:\Kori\immobile_code\RiseDown\tables\2025-05to05\Variable\Path4sData\FR_Prof\TIC\FRprofileTable_align' CondStr 'dffgfthres.mat'];
     load(fr_profile_path, 'avgFR_profile', 'neu_id', 'rec_name', 'timeStepRun');
   
     FR_Array_sorted = [];
-      % load('OrderLL.mat')
+ 
     for i = 1:length(sorted_All_ind)
         ind_i = sorted_All_ind(i);
         % FR_profile_ind = strcmp(RiseLLDownLickNeuronID.rec_name(ind_i), rec_name) & RiseLLDownLickNeuronID.neu_id(ind_i) == neu_id;
@@ -103,17 +72,14 @@ function PlotRiseLLDownL_imm(delay, cond)
     ylabel('Neuron No.');
    
         xlabel(namex);
-% title('OrderLL')
-        
+ 
 
     set(gcf, 'Position', [100 100  540 490]);
  
-    save_path1  = [name '-' CondStr 'orderLL'];
+    save_path1  = [name];
     savefig([save_path1 '.fig'])
     print('-painters','-dpdf', [save_path1 '.pdf'], '-r600')
     print('-painters','-dpng', [save_path1 '.png'], '-r600')
     %%%%%%%%%%%
-% sortedDataID = RiseLLDownLickNeuronID(sorted_All_ind,:);
-% dataname = ['RiseLLDownLArrayAllTr' cond '.mat']
-%  save(dataname, 'FR_Array_sorted', 'sortedDataID')
+ 
 end
